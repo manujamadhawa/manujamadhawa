@@ -2,11 +2,10 @@
 
 I'm a Software Engineering developer passionate about building clean, modern full-stack web applications and exploring Data Science & AI-driven workflows.
 
-- 🔭 **Featured Projects:**
+- 🚀 **Featured Projects:**
+  - **[Marginalia — Collaborative Research Annotation Platform](https://github.com/manujamadhawa/marginalia-research-platform)** — Illuminated Manuscript full-stack research workspace featuring a 3-column margin annotation engine, live SVG Bezier ink connectors, wax-seal resolution stamps, Socket.io Reading Circles, interactive citation graph, contradiction adjudication, and 1-click Markdown/LaTeX/BibTeX synthesis export.
   - **[Tidewright — Smart Harbor Platform](https://github.com/manujamadhawa/tidewright-smart-harbor)** — Full-stack maritime operations & fishing co-op platform for Galle Harbor (`LKGAL`) featuring a Living Admiralty Hydrographic Chart, real-time AIS & reverse auctions (Socket.io), offline-first IndexedDB catch sync, and a SHA-256 tamper-evident audit ledger.
   - **[Athenaeum Library System](https://github.com/manujamadhawa/Athenaeum-Library-System)** — Full-stack LMS featuring a Bento Grid Glassmorphism UI, role-based authentication, and automated late fee tracking.
-- 🌱 **Currently Exploring:** Full-Stack Architecture, Data Science & Modern AI Tooling
-- 💡 **Interests:** Clean UI/UX Design, Backend Systems, Data Analysis & Automation
 
 ---
 
